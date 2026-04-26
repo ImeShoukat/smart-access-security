@@ -63,8 +63,8 @@ Sistem ini menggunakan kombinasi:
 ---
 
 ## Diagram Schematic
-![Diagram Schematic (1)](image.png)
-![Diagam Schematic (2)](<Smart Access Security.png>)
+![Diagram Schematic (1)](image-1.png)
+![Diagam Schematic (2)](<Smart Access Security (1).png>)
 
 ## Struktur Program
 
@@ -80,7 +80,7 @@ Sistem ini menggunakan kombinasi:
 ---
 
 #### Video Presentasi
-
+[Video_Presentasi](https://youtu.be/ATKDyE-9jYE)
 #### Lingkungan Pengembangan
 [Tinkercad](https://www.tinkercad.com/things/2A458Apynvh-smart-access-security/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard&sharecode=2g9JQRgQP7kvgFAkANiepPjjnobGm5uKANzEPqM9lQM)
 ---
