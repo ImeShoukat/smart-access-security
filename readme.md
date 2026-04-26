@@ -1,0 +1,86 @@
+# Smart Access Security System (Arduino)
+Sistem Smart Access Security berbasis Arduino yang mengintegrasikan autentikasi password dan kontrol analog untuk mensimulasikan sistem keamanan pintu secara realistis.
+
+Kelompok 7 - Smart Access Security System
+Platform: Arduino + Tinkercad
+
+---
+
+## Fitur Utama
+- Input password menggunakan push button (3 digit)
+- Kontrol pintu menggunakan servo motor
+- Potentiometer sebagai simulasi handle pintu dari dalam (ADC)
+- LCD 16x2 untuk menampilkan status sistem
+- Buzzer sebagai feedback audio
+- RGB LED sebagai indikator kondisi sistem
+- Sistem lock otomatis setelah 3 kali kesalahan
+- Reset system
+
+---
+
+## Konsep Sistem
+
+Sistem ini menggunakan kombinasi:
+- **Input digital** → push button (password)
+- **Input analog (ADC)** → potentiometer (handle pintu)
+- **State system** → memisahkan kondisi pintu terbuka & tertutup
+
+---
+
+## Komponen yang Digunakan
+
+- Arduino Uno  
+- LCD 16x2 (I2C)  
+- Servo Motor  
+- Push Button (4 buah)  
+- Potentiometer  
+- Buzzer  
+- RGB LED  
+- Breadboard & Jumper  
+
+---
+
+## Cara Kerja
+
+1. Sistem menyala → LCD menampilkan `Enter Password`
+2. User memasukkan password melalui tombol (1-2-3)
+3. Jika benar:
+   - Pintu terbuka (servo 90°)
+   - LED hijau
+   - Buzzer berbunyi
+4. Jika salah:
+   - LED merah
+   - Attempt bertambah
+5. Jika salah 3x:
+   - Sistem terkunci (LOCKED)
+6. Potentiometer dapat digunakan untuk:
+   - Membuka/menutup pintu dari dalam
+7. Saat pintu ditutup:
+   - Sistem kembali ke mode password
+8. Tombol reset:
+   - Mengembalikan sistem ke kondisi awal
+
+---
+
+## Diagram Schematic
+![Diagram Schematic (1)](image.png)
+![Diagam Schematic (2)](<Smart Access Security.png>)
+
+## Struktur Program
+
+- Setup → inisialisasi sistem  
+- Loop → kontrol utama  
+- Fungsi:
+  - `accessGranted()`
+  - `accessDenied()`
+  - `resetSystem()`
+  - `beep()`
+  - `setColor()`
+
+---
+
+#### Video Presentasi
+
+#### Lingkungan Pengembangan
+
+---
