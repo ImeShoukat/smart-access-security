@@ -80,7 +80,7 @@ Sistem ini menggunakan kombinasi:
 ---
 
 #### Video Presentasi
-[Video_Presentasi](https://youtu.be/ATKDyE-9jYE)
+[Video_Presentasi](https://img.youtube.com/vi/ATKDyE-9jYE/0.jpg)](https://youtu.be/ATKDyE-9jYE)
 #### Lingkungan Pengembangan
 [Tinkercad](https://www.tinkercad.com/things/2A458Apynvh-smart-access-security/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard&sharecode=2g9JQRgQP7kvgFAkANiepPjjnobGm5uKANzEPqM9lQM)
 ---
